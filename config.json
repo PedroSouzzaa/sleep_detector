@@ -1,0 +1,8 @@
+{
+    "whatsapp_recipients": [
+        "+5591987499451",
+        "+5591981097628"
+    ],
+    "alert_cooldown_minutes": 5,      
+    "message_template": "⚠️ ALERTA DE SONO! O condutor está DORMINDO! Verifique imediatamente!"
+}
